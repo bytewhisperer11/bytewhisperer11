@@ -1,70 +1,35 @@
-# Hello! I'm Vishal Soni
+Updated the typography to give your profile a more distinctive, developer-oriented appearance.
 
-I'm a seasoned **Software Engineer** with over 7+ years of experience, specializing in **backend development**, **DevOps**, and **cloud infrastructure**. I bring expertise in tools like **Docker**, **Kubernetes**, **Pulumi**, **Terraform**, and cloud platforms like **AWS** and **Azure**. My development approach is grounded in **Object-Oriented Programming (OOP)** principles to ensure scalable and maintainable code.
+- Removed all section numbering.
+- Used monospace typography for section headings.
+- Used italics and blockquotes for personal thoughts.
+- Used selective bold emphasis for technical interests.
+- Preserved the existing content and structure.
 
-I'm currently open to remote job opportunities worldwide and am actively expanding my portfolio of **high-performance backend projects**. 
+### **Typography preview**
 
-## Skills
+# **Vishal Soni**
 
-- **Programming Languages**: Proficient inPython (Flask, FastAPI), TypeScript
-- **Cloud Architecture**: Expertise in AWS services including Lambda, EC2, S3, and managed Kubernetes with EKS; skilled in Azure cloud solutions using AKS.
-- **Infrastructure as Code (IaC)**: Strong proficiency in Pulumi and Terraform for automated infrastructure provisioning; experience with AWS CloudFormation for templating.
-- **Containerization & Orchestration**: Advanced knowledge of Docker for containerization, Kubernetes for orchestration, Argo CD for GitOps workflows, and Podman for managing container lifecycles.
-- **API Development**: Experienced in designing and developing RESTful APIs and GraphQL endpoints, utilizing API Gateway for routing and management.
+> *Interested in what happens after the code is written.*
 
-## Workflow & Tools
+I've worked across **DevOps** and **platform engineering**, with some experience in **Site Reliability Engineering (SRE)** and a foundation in **backend engineering**.
 
-### Languages & Frameworks
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%232B7489.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white)
+## `Questions that keep me curious`
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Pulumi](https://img.shields.io/badge/Pulumi-%237F45EC.svg?style=for-the-badge&logo=pulumi&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+How do we make infrastructure predictable without making it rigid?
 
-### CI/CD
-![GitLab](https://img.shields.io/badge/GitLab-%23FCA121.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![CircleCI](https://img.shields.io/badge/CircleCI-%23343434.svg?style=for-the-badge&logo=circleci&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%23000000.svg?style=for-the-badge&logo=github-actions&logoColor=white)
-![Argo](https://img.shields.io/badge/Argo-%23E01F65.svg?style=for-the-badge&logo=argo&logoColor=white)
+## `The systems I work with`
 
-### Databases
-![DynamoDB](https://img.shields.io/badge/DynamoDB-%233232DB.svg?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
-![RDS](https://img.shields.io/badge/Amazon%20RDS-%23F7A34B.svg?style=for-the-badge&logo=amazon-rds&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23C72A3D.svg?style=for-the-badge&logo=redis&logoColor=white)
+AWS · Kubernetes · Terraform · Argo CD · Python
 
-### Messaging
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-%234A86C7.svg?style=for-the-badge&logo=rabbitmq&logoColor=white)
+## `From the field`
 
-### API Testing & Development
-![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![Insomnia](https://img.shields.io/badge/Insomnia-%234B4B4B.svg?style=for-the-badge&logo=insomnia&logoColor=white)
+## `The learning queue`
 
-### Monitoring & Observability
-![Grafana](https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-%23E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white)
-![Netdata](https://img.shields.io/badge/Netdata-%23000000.svg?style=for-the-badge&logo=netdata&logoColor=white)
+## `About this space`
 
-### Service Mesh
-![Istio](https://img.shields.io/badge/Istio-%23000000.svg?style=for-the-badge&logo=istio&logoColor=white)
+*Always interested in exchanging ideas, collaborating and learning something new.*
 
-### Version Control & Collaboration
-![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-%23FCA121.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+GitHub doesn't support arbitrary custom fonts in README files, so I've used native Markdown typography rather than Unicode decorative fonts, external CSS or images.
 
-## About Me
-
-- 🌐 Open to job opportunities worldwide 🌎
-- 🧩 Enthusiast of modern cloud architectures, microservices, and object-oriented design
-- 📈 Striving to make impactful contributions with scalable solutions
-- 🌱 Currently learning advanced TypeScript, OOP, design patterns, and exploring **Hugging Face**, **LangChain**, and **LangGraph** for AI & NLP model development
-
----
-
-Looking forward to connecting and collaborating!
+Download updated README.md⁠
