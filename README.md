@@ -1,12 +1,3 @@
-Updated the typography to give your profile a more distinctive, developer-oriented appearance.
-
-- Removed all section numbering.
-- Used monospace typography for section headings.
-- Used italics and blockquotes for personal thoughts.
-- Used selective bold emphasis for technical interests.
-- Preserved the existing content and structure.
-
-### **Typography preview**
 
 # **Vishal Soni**
 
